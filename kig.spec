@@ -2,7 +2,7 @@
 %global pyvernum %(echo %{pyver}|sed -e 's,\\.,,g')
 Summary:	KDE Interactive Geometry
 Name:		kig
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPLv2+ and GFDL
 Group:		Graphical desktop/KDE
